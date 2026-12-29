@@ -1,0 +1,211 @@
+
+/* General styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Main container */
+
+.container {
+    width: 90%;
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+/* Registration form */
+
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+form h2 {
+    color: #243b55;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-top: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 7px;
+}
+
+/* Input fields */
+
+input[type="text"],
+input[type="date"],
+input[type="email"],
+input[type="tel"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #243b55;
+}
+
+/* Radio buttons and checkboxes */
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.options input {
+    width: auto;
+}
+
+/* Submit button */
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: #243b55;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #426b91;
+}
+
+/* Result page */
+
+.result-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.result-card h2 {
+    text-align: center;
+    color: #243b55;
+}
+
+/* Result table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #ddd;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+th {
+    background-color: #243b55;
+    color: white;
+}
+
+/* Back button */
+
+.back-btn {
+    display: block;
+    text-align: center;
+    background-color: #243b55;
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 6px;
+    margin-top: 25px;
+}
+
+.back-btn:hover {
+    background-color: #426b91;
+}
+
+/* Footer */
+
+footer {
+    background-color: #141e30;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 95%;
+    }
+
+    form, .result-card {
+        padding: 18px;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+}
+@media print {
+    .back-btn, button, footer {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+}
